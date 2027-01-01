@@ -1,0 +1,15 @@
+# Windows x64 / Python 3.9. Versions used by the offline regression runner.
+# The local speech server also needs a compatible GPT-SoVITS environment.
+numpy==1.23.4
+scipy==1.9.3
+Pillow==9.3.0
+sounddevice==0.4.6
+soundfile==0.12.1
+psutil==5.9.7
+pywin32==305
+pypinyin==0.50.0
+jieba==0.42.1
+praat-parselmouth==0.4.2
+tokenizers==0.19.1
+PyYAML==6.0
+sentencepiece==0.1.99
